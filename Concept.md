@@ -17,3 +17,9 @@ To pay for these skills, the Player will get a small amount of currency when eac
 Similarly, the Hacker will have 'deck' of objects it can spawn (say, a 100). 
 
 The Player wins when the Hacker runs out of objects to spawn, and loses when his server(s) are 100% compromised. 
+
+### Hacker
+Ideally, there will be several Hacker personalities. These personalities will have a subset of Objects (along with the generic ones) and a playstyle. They will also be associated with a colour.
+
+### Corporation
+AS with the Hacker, the Corp that hires the Player will have a subset of skills (along with generics) and a colour.
